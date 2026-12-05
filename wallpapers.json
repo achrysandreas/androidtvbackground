@@ -5,14 +5,14 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/12_12_12.jpg"
   },
   {
-    "title": "Animals",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Animals.jpg"
-  },
-  {
     "title": "Brothers",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Brothers.jpg"
+  },
+  {
+    "title": "Campus Drivers",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Campus_Drivers.jpg"
   },
   {
     "title": "Carrie",
@@ -35,19 +35,14 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Guarding_Stars.jpg"
   },
   {
+    "title": "In A Holidaze",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/In_a_Holidaze.jpg"
+  },
+  {
     "title": "In The Grey",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/In_the_Grey.jpg"
-  },
-  {
-    "title": "Kill Jackie",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Kill_Jackie.jpg"
-  },
-  {
-    "title": "Last Seen",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Last_Seen.jpg"
   },
   {
     "title": "Madden",
@@ -75,16 +70,6 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Nocturne.jpg"
   },
   {
-    "title": "One Last Shot",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/One_Last_Shot.jpg"
-  },
-  {
-    "title": "Snoopy Presents  12 Days Of Snoopy",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Snoopy_Presents__12_Days_of_Snoopy.jpg"
-  },
-  {
     "title": "Steps",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Steps.jpg"
@@ -100,14 +85,14 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Love_Hypothesis.jpg"
   },
   {
+    "title": "The Man With The Bag",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Man_with_the_Bag.jpg"
+  },
+  {
     "title": "The Mosquito Bowl",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Mosquito_Bowl.jpg"
-  },
-  {
-    "title": "Unabomber",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/UNABOMBER.jpg"
   },
   {
     "title": "Way Of The Warrior Kid",
@@ -118,5 +103,10 @@
     "title": "Yaga",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/YAGA.jpg"
+  },
+  {
+    "title": "Youth",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Youth.jpg"
   }
 ]
