@@ -26,7 +26,7 @@ headers = {
 date_str = datetime.now().strftime("%Y%m%d")
 
 # Set the number of movies and tvshows to get
-numberofmovies = 20
+numberofmovies = 10
 numberoftvshows = 10
 
 # TV Exclusion list - this filter will exclude TV shows from chosen countries that have a specific genre
@@ -294,7 +294,7 @@ trending_movies_url = f'{TMDB_BASE_URL}/discover/movie?without_genres=27|99&with
 trending_tvshows_url = f'{TMDB_BASE_URL}/discover/tv?without_genres=10766|10763|10767|10768|99&with_type=4|5|6&certification.lte=15&certification_country=GB&include_adult=false&include_video=false&with_origin_country=US|GB|CA|AU&language=en-US&region=GB&sort_by=popularity.desc&vote_average.gte=6&vote_count.gte=10&watch_region=GB&first_air_date.gte={max_air_date}&first_air_date.lte={tmdb_date}'   #&sort_by=first_air_date.desc&first_air_date.gte={max_air_date}&include_null_first_air_dates=false
 
 # Fetch more than required to allow filtering
-initial_fetch_count = numberofmovies + 10  # Fetch 15 to get at least 5 valid ones
+initial_fetch_count = numberofmovies + 10  # Fetch 10 more to get at least 5 valid ones
 trending_movies_response = requests.get(trending_movies_url, headers=headers)
 all_movies = trending_movies_response.json().get('results', [])[:initial_fetch_count]
 
