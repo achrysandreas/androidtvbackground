@@ -420,7 +420,7 @@ def create_blurry_background(image, size=(3840, 2160), blur_radius=800, dither_s
     
     return bg_img, is_uniform
 
-def generate_background_fast(input_img, target_width=2700):    #target_width=3840
+def generate_background_fast(input_img, target_width=3840):    #target_width=3840 default value, gets overriden by calling function
     # Step 1: Create blurry/dark canvas
     canvas_rgb, is_uniform = create_blurry_background(input_img, size=(3840, 2160), blur_radius=800)
 
@@ -673,7 +673,7 @@ def process_image(image_url, title, is_movie, genre, year, rating, duration=None
         input_img = Image.open(BytesIO(response.content))
 
         # Generate blurred/vignette background instead of static overlay
-        bckg = generate_background_fast(input_img, target_width=3840)
+        bckg = generate_background_fast(input_img, target_width=3840*0.8)    #3840
 
         draw = ImageDraw.Draw(bckg)
 
