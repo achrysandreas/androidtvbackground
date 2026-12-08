@@ -40,19 +40,14 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/In_a_Holidaze.jpg"
   },
   {
-    "title": "In The Grey",
+    "title": "Kill Jackie",
     "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/In_the_Grey.jpg"
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Kill_Jackie.jpg"
   },
   {
     "title": "Madden",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Madden.jpg"
-  },
-  {
-    "title": "Masterplan",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Masterplan.jpg"
   },
   {
     "title": "Matchbox The Movie",
@@ -80,6 +75,11 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Body.jpg"
   },
   {
+    "title": "The Gallerist",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Gallerist.jpg"
+  },
+  {
     "title": "The Love Hypothesis",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Love_Hypothesis.jpg"
@@ -103,10 +103,5 @@
     "title": "Yaga",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/YAGA.jpg"
-  },
-  {
-    "title": "Youth",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Youth.jpg"
   }
 ]
