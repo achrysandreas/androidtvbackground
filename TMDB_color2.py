@@ -284,7 +284,7 @@ def should_exclude_tvshow(tvshow, tv_excluded_countries=tv_excluded_countries, t
 #trending_tvshows_url = f'{TMDB_BASE_URL}/trending/tv/week?language={LANGUAGE}'
 
 # Discover URLs
-future_air_date = datetime.now() + timedelta(days=7)
+future_air_date = datetime.now().strftime("%Y-%m-%d") + timedelta(days=7)
 tmdb_date = future_air_date.strftime("%Y-%m-%d")
 print(
   f"[max_air_date] {max_air_date}, tmdb_date {tmdb_date}, future_air_date {future_air_date}"
