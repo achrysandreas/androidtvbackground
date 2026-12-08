@@ -222,8 +222,8 @@ def should_exclude_movie(movie, movie_excluded_countries=movie_excluded_countrie
     if any(keyword in movie_keywords for keyword in excluded_keywords):
         return True
     
-    if release_date and release_date < max_air_date:
-        return True
+#    if release_date and release_date < max_air_date:
+#        return True
         
     return False
 
@@ -284,7 +284,7 @@ def should_exclude_tvshow(tvshow, tv_excluded_countries=tv_excluded_countries, t
 #trending_tvshows_url = f'{TMDB_BASE_URL}/trending/tv/week?language={LANGUAGE}'
 
 # Discover URLs
-future_air_date = datetime.now() + timedelta(days=7)
+future_air_date = (datetime.now() + timedelta(days=7)).strftime("%Y-%m-%d")
 #tmdb_date = future_air_date.strftime("%Y-%m-%d")
 tmdb_date = datetime.now().strftime("%Y-%m-%d")
 print(
