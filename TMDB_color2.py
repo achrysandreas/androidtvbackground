@@ -444,7 +444,7 @@ def generate_background_fast(input_img, target_width=3840):    #target_width=384
         fade_power=2.5,    #1.75
         position="bottom-left",
         offset_left=0,    #original=0, last version=0-w/2, last last version 0-w/3
-        offset_bottom=h/5    #150
+        offset_bottom=h/8    #150, last version h/5
     )
     mask = mask.filter(ImageFilter.GaussianBlur(radius=60))
 
