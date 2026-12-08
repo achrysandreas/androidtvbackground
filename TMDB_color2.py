@@ -673,7 +673,8 @@ def process_image(image_url, title, is_movie, genre, year, rating, duration=None
         input_img = Image.open(BytesIO(response.content))
 
         # Generate blurred/vignette background instead of static overlay
-        bckg = generate_background_fast(input_img, target_width=3840*0.8)    #3840
+        bckg_width = 3840 * 0.8
+        bckg = generate_background_fast(input_img, target_width=bckg_width)    #3840
 
         draw = ImageDraw.Draw(bckg)
 
