@@ -367,7 +367,7 @@ def resize_logo(image, width, height):
     return resized_img
 
 
-def vignette_side(h, w, fade_ratio=5, fade_power=5.0, position="bottom-left", offset_left=0, offset_bottom=0):
+def vignette_side(h, w, fade_ratio=5, fade_power=5.0, position="bottom-left", offset_left=0, offset_bottom=0):    #values are overriden by calling function
     """
     Create a vignette mask for the given position.
     offset_left / offset_bottom allow shifting the start of the fade inward in pixels.
@@ -443,7 +443,7 @@ def generate_background_fast(input_img, target_width=3840):    #target_width=384
         fade_ratio=0.5,
         fade_power=1.75,
         position="bottom-left",
-        offset_left=0-w/3,    #original=0, last version=0-w/2
+        offset_left=0,    #original=0, last version=0-w/2, last last version 0-w/3
         offset_bottom=h/5    #150
     )
     mask = mask.filter(ImageFilter.GaussianBlur(radius=60))
