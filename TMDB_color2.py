@@ -445,8 +445,8 @@ def generate_background_fast(input_img, target_width=3840):    #target_width=384
     h, w = img_resized.height, img_resized.width
     mask = vignette_side(
         h, w,
-        fade_ratio=0.5,    #0.25
-        fade_power=1.5,    #2.5 1.75
+        fade_ratio=0.0,    #0.25. #position
+        fade_power=1.5,    #2.5 1.75. #spread
         position="bottom-left",
         offset_left=0,    #original=0, last version=0-w/2, last last version 0-w/3
         offset_bottom=h/8    #150, last version h/5
