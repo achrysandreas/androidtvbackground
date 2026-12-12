@@ -30,11 +30,6 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Clashing_Through_the_Snow.jpg"
   },
   {
-    "title": "Crew Girl",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Crew_Girl.jpg"
-  },
-  {
     "title": "Guarding Stars",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Guarding_Stars.jpg"
@@ -98,5 +93,10 @@
     "title": "Yaga",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/YAGA.jpg"
+  },
+  {
+    "title": "Youth",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Youth.jpg"
   }
 ]
