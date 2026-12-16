@@ -3,7 +3,7 @@ name: Generate TMDB Backgrounds 2
 on:
   schedule:
     # Runs automatically every Sat at midnight UTC
-    - cron: '0 0 * * 6'
+    - cron: '0 0 * * 3,6'
   workflow_dispatch: # Allows manual execution
 
 jobs:
