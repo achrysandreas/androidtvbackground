@@ -15,11 +15,6 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Bad_Day.jpg"
   },
   {
-    "title": "Brothers",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Brothers.jpg"
-  },
-  {
     "title": "Campus Drivers",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Campus_Drivers.jpg"
@@ -33,6 +28,11 @@
     "title": "Guarding Stars",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Guarding_Stars.jpg"
+  },
+  {
+    "title": "Harry Potter And The Goblet Of Fire",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Harry_Potter_and_the_Goblet_of_Fire.jpg"
   },
   {
     "title": "In A Holidaze",
@@ -50,6 +50,11 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Kill_Jackie.jpg"
   },
   {
+    "title": "Minimum Wage",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Minimum_Wage.jpg"
+  },
+  {
     "title": "Nocturne",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Nocturne.jpg"
@@ -60,14 +65,14 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Practical_Magic_2.jpg"
   },
   {
+    "title": "Ray Gunn",
+    "author": "GitHub Wallpaper Feed",
+    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Ray_Gunn.jpg"
+  },
+  {
     "title": "Steps",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Steps.jpg"
-  },
-  {
-    "title": "The Blame",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Blame.jpg"
   },
   {
     "title": "The Body",
@@ -75,28 +80,13 @@
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Body.jpg"
   },
   {
-    "title": "The Gallerist",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Gallerist.jpg"
-  },
-  {
     "title": "The Man With The Bag",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Man_with_the_Bag.jpg"
   },
   {
-    "title": "The Mosquito Bowl",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/The_Mosquito_Bowl.jpg"
-  },
-  {
     "title": "Yaga",
     "author": "GitHub Wallpaper Feed",
     "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/YAGA.jpg"
-  },
-  {
-    "title": "Youth",
-    "author": "GitHub Wallpaper Feed",
-    "url_img": "https://raw.githubusercontent.com/achrysandreas/androidtvbackground/main/tmdb_backgrounds2/Youth.jpg"
   }
 ]
